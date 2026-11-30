@@ -12,7 +12,7 @@ Fabric client mod project for Minecraft Java 1.21.11.
 
 ## Chức năng (0.2.0)
 
-Đứng yên một chỗ: tự tìm ô đất 2x2 trong bán kính 4 block, trồng 4 spruce sapling, bón bone meal tới khi mọc mega spruce, chặt 1 lần vào gốc bằng rìu chặt cả cây, rồi lặp lại. Tự nạp bone meal (ô hotbar 9) và sapling (ô hotbar 8) từ túi đồ. Rìu cần nằm sẵn trong hotbar. Chỉnh hằng số ở đầu `SpruceFarmLogic.java`.
+Đứng yên một chỗ. Trước tiên **đặt vị trí**: nhìn vào mặt trên block đất, ngay giữa 4 block sẽ là cây 2x2, rồi bấm **G** (Shift + G để xóa). Sau đó bấm **K** để farm: trồng 4 spruce sapling, bón bone meal tới khi mọc mega spruce, chặt 1 lần vào gốc bằng rìu chặt cả cây, rồi lặp lại. Tự nạp bone meal (ô hotbar 9) và sapling (ô hotbar 8) từ túi đồ. Rìu cần nằm sẵn trong hotbar. Chỉnh hằng số ở đầu `SpruceFarmLogic.java`.
 
 ## Build with GitHub Actions
 
